@@ -1,0 +1,7 @@
+{
+    "name": "Українська мова",
+    "description": "Ukrainian language for WebSpace Engine",
+    "type": "language",
+    "foldername": "LangUkrainian",
+    "classname": "LangUkrainianPlugin"
+}
