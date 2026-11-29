@@ -9,27 +9,27 @@ return [
     'Administrators' => 'Адміністратори',
 
     // user search
-    'Login exact match' => 'Точний збіг логіну',
+    'Login exact match' => 'Точний збіг логіна',
     'Banned' => 'Заблокований',
     'Deleted' => 'Видалений',
 
     // user list
     'List of users' => 'Список користувачів',
     'Create user' => 'Створити користувача',
-    'Фамилия и имя' => 'Прізвище та і\'мя',
+    'Full name' => 'Прізвище та ім\'я',
     'Phone & E-Mail' => 'Телефон та E-Mail',
     'Group' => 'Група',
     'Subscribed to newsletter' => 'Підписаний на розсилку',
     'Are you sure you want to delete the user?' => 'Ви справді бажаєте видалити користувача?',
 
     // user form
-    'Account' => 'Користувач',
-    'Creating a user' => 'Сворення користувача',
+    'Account' => 'Обліковий запис',
+    'Creating a user' => 'Створення користувача',
     'User editing' => 'Редагування користувача',
     'Login' => 'Логін',
     'New password' => 'Новий пароль',
     'Leave blank if you don\'t want to change' => 'Залиште поле пустим, якщо не бажаєте змінювати',
-    'Firstname' => 'І\'мя',
+    'Firstname' => 'Ім\'я',
     'Lastname' => 'Прізвище',
     'Patronymic' => 'По-батькові',
     'Gender' => 'Стать',
@@ -46,7 +46,7 @@ return [
     'Allows to specify any information up to 250 characters' => 'Можна вказати будь-яку інформацію до 250 символів',
     'Web-site' => 'Веб-сайт',
     'Messengers' => 'Месенджери',
-    'Регистрационный номер' => 'Реєстраційний номер',
+    'Registration number' => 'Реєстраційний номер',
     'Registration No' => 'Реєстр. номер',
     'ID' => 'ID',
     'Tax ID' => 'Податковий номер',
@@ -59,10 +59,10 @@ return [
     'Contact' => 'Контакт',
     'Edit contact' => 'Змінити контакт',
     'Auth code' => 'Код авторизації',
-    'Registered' => 'Зареєстровий',
+    'Registered' => 'Зареєстрований',
     'Last update' => 'Останнє ред.',
     'Last login' => 'Остання акт.',
-    'Last Ip' => 'Останній Ip',
+    'Last Ip' => 'Останній IP',
 
     // user without group
     'WITHOUT_GROUP' => 'Без групи',
@@ -72,10 +72,9 @@ return [
     'Create group' => 'Створити групу',
     'Count users' => 'Користувачів',
     'Permissions' => 'Права доступу',
-    'Count' => 'Прав доступно',
     'Permissions count' => 'Кількість дозволів',
     'No permissions' => 'Без прав',
-    'Are you sure you want to delete the group?' => 'Ви справді баєжаєте видалити групу?',
+    'Are you sure you want to delete the group?' => 'Ви справді бажаєте видалити групу?',
 
     // user group form
     'Create a group' => 'Створення групи',
@@ -87,9 +86,9 @@ return [
     // newsletters
     'New newsletter' => 'Нова розсилка',
     'Message' => 'Текст повідомлення',
-    'List of subscribers' => 'Список підписчиків',
-    'Add address' => 'Добавити адресу',
-    'Are you sure you want to delete the subscriber address?' => 'Ви справді бажаєте видалити адресу підписчика?',
+    'List of subscribers' => 'Список підписників',
+    'Add address' => 'Додати адресу',
+    'Are you sure you want to delete the subscriber address?' => 'Ви справді бажаєте видалити адресу підписника?',
     'all' => 'Для всіх',
     'users' => 'Користувачі',
     'subscribers' => 'Підписники',

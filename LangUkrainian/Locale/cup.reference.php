@@ -27,14 +27,14 @@ return [
 
     // payments
     'Payment methods' => 'Методи оплати',
-    'Create method' => 'Створення методу',
+    'Create method' => 'Створити метод',
     'Create a new payment method' => 'Створення нового методу оплати',
     'Edit payment method' => 'Редагування методу оплати',
 
     // deliveries
     'Create a new delivery' => 'Створення нової доставки',
     'Edit delivery' => 'Редагування доставки',
-    'Add service' => 'Додати',
+    'Add service' => 'Додати послугу',
     'Cart total must be greater than or equal.' => 'Загальна сума кошика повинна бути більшою або рівною.',
 
     // address formats
@@ -42,8 +42,8 @@ return [
     'Edit address format' => 'Редагування формату адреси',
 
     // store locations
-    'Create a new store location' => 'Створення нового місця магазину',
-    'Edit store location' => 'Змінити розташування магазину',
+    'Create a new store location' => 'Створення нового місця розташування магазину',
+    'Edit store location' => 'Редагування місця розташування магазину',
     'Opening Times' => 'Час відкриття',
     'Fill in your stores opening times.' => 'Вкажіть час роботи магазинів.',
 

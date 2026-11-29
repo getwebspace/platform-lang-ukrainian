@@ -7,13 +7,13 @@ return [
 
     // list
     'List of pages'  =>  'Список сторінок',
-    'Create page'  =>  'створити сторінку',
+    'Create page'  =>  'Створити сторінку',
     'Title'  =>  'Заголовок',
     'Link'  =>  'Посилання',
     'Are you sure you want to delete the page?'  =>  'Ви справді бажаєте видалити сторінку?',
 
     // form
-    'Create a new page'  =>  'Cтворення нової сторінки',
+    'Create a new page'  =>  'Створення нової сторінки',
     'Page editing'  =>  'Редагування сторінки',
     'Page'  =>  'Сторінка',
     'Short page description'  =>  'Короткий опис сторінки',

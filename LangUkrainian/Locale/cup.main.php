@@ -44,7 +44,7 @@ return [
     'Dedicated RAM' => 'Виділено ОЗП',
     'Maximum upload file size' => 'Максимальний розмір файлу, що завантажується',
     'Maximum downloadable files' => 'Максимальна кількість файлів, що завантажуються',
-    'Здесь вы можете сохранять собственные заметки и памятки' => 'Тут ви можете зберігати власні нотатки та пам\'ятки',
+    'Here you can save your own notes and memos' => 'Тут ви можете зберігати власні нотатки та пам\'ятки',
 
     'platform for managing content on the site' => 'платформа для керування контентом на сайті',
 
@@ -55,7 +55,7 @@ return [
     'Install' => 'Встановлення',
     'Update' => 'Оновлення',
     'platform WebSpace Engine' => 'платформи WebSpace Engine',
-    'License agreement' => 'Ліцензійні угоди',
+    'License agreement' => 'Ліцензійна угода',
     'Self system check' => 'Самоперевірка системи',
     'If any of these items fail the test' => 'Якщо будь-який із цих пунктів не пройшов перевірку',
     'then please follow the steps to fix it' => 'то будь ласка, виконайте дії для виправлення цього',

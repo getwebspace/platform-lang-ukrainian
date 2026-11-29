@@ -1,6 +1,9 @@
 <?php declare(strict_types=1);
 
 return array_merge(
+    // the new admin panel (Tailwind + Alpine): filters, dashboard, access matrix, history, quick view...
+    require_once 'cup.ui.php',
+
     require_once 'cup.catalog.php',
     require_once 'cup.category.php',
     require_once 'cup.editor.php',

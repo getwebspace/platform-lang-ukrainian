@@ -19,7 +19,7 @@ return [
     'Disabled' => 'Вимкнено',
     'Value' => 'Значення',
     'Format' => 'Формат',
-    'Service' => 'Служба',
+    'Service' => 'Послуга',
     'Condition' => 'Умова',
     'Conditions' => 'Умови',
     'Geocode' => 'Геокодування',
@@ -28,7 +28,7 @@ return [
     'Other' => 'Інше',
     'Plugin' => 'Плагін',
     'No data' => 'Немає даних',
-    'Site disabled!' => 'Сайт відключен!',
+    'Site disabled!' => 'Сайт вимкнено!',
     'Comment' => 'Коментар',
     'Print' => 'Роздрукувати',
     'Type' => 'Тип',
@@ -47,13 +47,13 @@ return [
     'Errors were found in the form, please check the fields highlighted in red, correct the errors and try again.' => 'У формі виявлено помилки, перевірте поля, виділені червоним, виправте помилки та повторіть спробу.',
     'Tags' => 'Теги',
     'Add tags' => 'Додайте теги',
-    'A careful check of the value is required!' => 'Потрібна ретельна перевірка вартості!',
+    'A careful check of the value is required!' => 'Потрібна ретельна перевірка значення!',
 
     // ***
     // Forbidden page
     // ***
-    'Access is denied' => 'В доступі відмовлено',
-    'You currently do not have access to the requested page!' => 'В даний час у вас немає доступу до запитаної сторінки!',
+    'Access is denied' => 'У доступі відмовлено',
+    'You currently do not have access to the requested page!' => 'Наразі у вас немає доступу до запитаної сторінки!',
     'If you are sure that the address is typed correctly:' => 'Якщо ви впевнені, що адреса введена правильно:',
     'check permissions' => 'перевірте права доступу',
     'contact the administrator' => 'зв\'яжіться з адміністратором',
@@ -80,7 +80,7 @@ return [
 
     // task status
     'Queue' => 'Черга',
-    'Work' => 'Працюе',
+    'Work' => 'Працює',
     'Done' => 'Зроблено',
     'Error' => 'Помилка',
     'Canceled' => 'Скасовано',
@@ -91,11 +91,11 @@ return [
     // ***
 
     // status
-    'work' => 'Працюе',
+    'work' => 'Працює',
     'delete' => 'Видалено',
     'moderate' => 'Модерується',
-    'block' => 'Block',
-    'cancel' => 'Canceled',
+    'block' => 'Заблоковано',
+    'cancel' => 'Скасовано',
 
     // api access
     'key' => 'Ключі та користувачі',
@@ -118,19 +118,19 @@ return [
     'title' => 'Назва',
     'price' => 'Ціна',
     'price_wholesale' => 'Оптова ціна',
-    'stock' => 'На складі',
+    'price_self' => 'Інша ціна',
+    'stock' => 'Наявність',
     'date' => 'Дата',
     'order' => 'Порядок',
     'DESC' => 'За зменшенням',
     'ASC' => 'За зростанням',
 
     // btn
-    'View' => 'Детальніше',
+    'View' => 'Перегляд',
     'Change' => 'Змінити',
     'Create' => 'Створити',
     'Update' => 'Оновити',
-    'Delete' => 'Вилучити',
-    'Посмотреть' => 'Подивитись',
+    'Delete' => 'Видалити',
     'Save' => 'Зберегти',
     'Installation and update' => 'Встановлення та оновлення',
     'Add' => 'Додати',

@@ -14,10 +14,10 @@ return [
     // form
     'Create a new publication' => 'Створення нової публікації',
     'Publication editing' => 'Редагування публікації',
-    'Publication' => 'Публикація',
+    'Publication' => 'Публікація',
     'Poll' => 'Опитування',
     'Preview' => 'Попередній перегляд',
-    'Заголовок публикации обязателен к заполнению и может содержать не более 255 символов' => 'Заголовок публікації є обов\'язковим до заповнення і може містити не більше 255 символів.',
+    'The title of the publication is required and can contain no more than 255 characters' => 'Заголовок публікації є обов\'язковим до заповнення і може містити не більше 255 символів.',
     'Link to view the article. You can leave it blank, then the value will be generated automatically. Only Latin characters and numbers without spaces are allowed' => 'Посилання для перегляду статті у браузері. Можна залишити порожнім, тоді значення буде згенеровано автоматично. Допустимо використання тільки латинських символів та цифер без пробілів',
     'Brief content' => 'Короткий зміст',
     'Full content' => 'Повний вміст',
@@ -31,7 +31,7 @@ return [
     'List of categories' => 'Список категорій',
     'Is public' => 'Публічна',
     'With nested' => 'Вкладені',
-    'Are you sure you want to delete a post category?' => 'Ви справді бажаєте видалити катерію публікації?',
+    'Are you sure you want to delete a post category?' => 'Ви справді бажаєте видалити категорію публікацій?',
 
     // form
     'News' => 'Новини',

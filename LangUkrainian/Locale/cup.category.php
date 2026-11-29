@@ -6,8 +6,8 @@ return [
     // ***
 
     'Create category'  =>  'Створити категорію',
-    'Change category'  =>  'змінити категорію',
-    'Create a new category'  =>  'Створити нову категорію',
+    'Change category'  =>  'Змінити категорію',
+    'Create a new category'  =>  'Створення нової категорії',
     'Category editing'  =>  'Редагування категорії',
     'Primary category'  =>  'Основна категорія',
     'Hidden category' => 'Прихована категорія',

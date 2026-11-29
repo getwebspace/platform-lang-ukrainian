@@ -23,7 +23,7 @@ return [
     'EXCEPTION_EMAIL_MISSING' => 'E-Mail відсутній',
     'EXCEPTION_MESSAGE_MISSING' => 'Повідомлення відсутнє',
     'EXCEPTION_NAME_MISSING' => 'Ім\'я відсутнє',
-    'EXCEPTION_USER_UUID_MISSING' => 'Користувач UUID відсутній',
+    'EXCEPTION_USER_UUID_MISSING' => 'UUID користувача відсутній',
     'EXCEPTION_ACTION_VALUE_MISSING' => 'Значення дії відсутнє',
     'EXCEPTION_UNIQUE_MISSING' => 'Унікальне значення відсутнє',
 
