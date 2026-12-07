@@ -46,6 +46,8 @@ return [
     'confirmation' => 'підтвердження',
     'Confirmation email template' => 'Шаблон листа з підтвердженням',
     'Copied' => 'Скопійовано',
+    'Copy credentials' => 'Копіювати облікові дані',
+    'Copy MCP config' => 'Копіювати конфіг MCP',
     'Copy' => 'Копіювати',
     'Copy path' => 'Копіювати шлях',
     'Correspondent account' => 'Кореспондентський рахунок',
