@@ -65,6 +65,9 @@ return [
     'No data about background tasks' => 'Немає даних про фонові завдання',
     'Update search index' => 'Оновити пошуковий індекс',
     'Convert all images' => 'Перетворити всі зображення',
+    'Clear cache' => 'Очистити кеш',
+    'Clear logs' => 'Очистити журнали',
+    'Clear task history' => 'Очистити історію завдань',
     'Are you sure you want to perform this action now?' => 'Ви впевнені, що бажаєте виконати цю дію зараз?',
 
     // ***
