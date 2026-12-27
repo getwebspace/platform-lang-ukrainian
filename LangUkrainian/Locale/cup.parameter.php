@@ -158,6 +158,8 @@ return [
     'Enabling and disabling sending an email to a client' => 'Увімкнення та вимкнення надсилання листа клієнту',
     'Client mail template' => 'Шаблон листа клієнту',
     'Enabling and disabling sending a email to the administrator' => 'Увімкнення та вимкнення надсилання листа адміністратору',
+    'Administrator group' => 'Група адміністраторів',
+    'The letter is also sent to every user of the selected group who has an e-mail' => 'Лист також надсилається всім користувачам обраної групи, у яких вказано e-mail',
     'Administrator mail template' => 'Шаблон листа адміністратору',
     'If there is no value, the email will not be sent' => 'Якщо значення немає, лист не надсилатиметься',
 
